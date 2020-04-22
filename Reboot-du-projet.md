@@ -70,3 +70,13 @@ J'ai suivi les instructions sur cette page : https://die-antwort.eu/techblog/201
 
 (toute la procédure d'installation a été réalisée en ssh à distance)
 
+2 anomalies pendant l'installation
+* l'étape "apt-get install... openbox" a installé toute la suite libre office. Sans doute parce que raspbian avait déjà ces packages installés
+* les modifications du démarrage de openbox ne sont pas prises en compte. Je pense que ce n'est pas openbox qui est lancé, mais le bureau standard
+
+# Reflexion pour la suite
+
+Plusieurs hypothèses :
+* Réaliser l'application en client lourd (graphique) avec python par exemple
+* Fait une webapp dans un chromium lancé au démarrage, qui communique (websockets) avec un backoffice qui s'occupe notamment de la communication hardware avec le clavier
+* Réaliser une application avec Electron (electronjs.org). 
